@@ -95,6 +95,22 @@ Older versions are on the [Releases](https://github.com/stoicsoft/1VideoTool-rel
 - **Private by default.** Productions stay on your disk. Provider keys live in the macOS Keychain, the Windows Credential Manager or the Linux keyring, and never reach the director CLI.
 - **Part of the StoicSoft suite.** 1VideoTool can make a 1MarketingTool campaign's episodes (Beta) and connects to 1AudioTool in one click.
 
+## Screenshots
+
+<p align="center"><img src="images/screenshots/01-home-composer.jpg" alt="The Home screen: the What are we making? box with a prompt for a 30-second explainer about tides, chips for Auto picked · Explainer · 16:9 · 30s, Attach, Agent and Claude Code directs it, a Direct it button, the Preview first switch, and three written films below" width="100%"></p>
+<p align="center"><sub><b>Describe the video.</b> Auto picks the kind, the frame and the length, and Preview first drafts it with text cards and a scratch voice at no render cost.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/02-editor.jpg" alt="The Editor after a Preview first draft: six scenes listed on the left, a text-card preview of scene 2, the agent box with suggestions such as Make it shorter, and Shots, Text, Voice, Music and SFX tracks below" width="380"><br><sub><b>The Editor.</b> Every production opens on a timeline; edit by hand or ask the agent in words, and the cut saves itself.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/03-render-full-video.jpg" alt="The Render full video sheet over the Editor, with Quality set to Full and a summary of about 6 minutes, 6 scenes and a Local cost" width="380"><br><sub><b>Render full video.</b> Before anything spends, the sheet shows how long the render takes, how many scenes it makes and what it costs.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/04-script-gate.jpg" alt="The Agent log with a Claude Code run waiting at the Script ready gate: six numbered script lines, Checks passed 18 of 18, and Approve and Request changes buttons" width="380"><br><sub><b>Approve as it goes.</b> With Ask at gates on, the director stops at the script, the animatic and the final cut until you approve or ask for changes.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/05-1marketingtool-pairing.jpg" alt="A Windows window with the dialog 1MarketingTool wants to connect, marked Beta, a Not verified: unsigned app warning above the program path, what it will be able to do, and Don't allow and Allow buttons" width="380"><br><sub><b>1MarketingTool pairing (Beta).</b> You allow the connection the first time 1MarketingTool asks for a campaign's episodes, and can end it in Settings → MCP access.</sub></td>
+  </tr>
+</table>
+
 ## Updates
 
 1VideoTool updates itself. It reads `latest.json` from the latest published release and verifies each update's `.sig` signature before installing; an update whose signature doesn't match is refused. On macOS the update is the `.app.tar.gz` for your chip, on Windows the setup `.exe`, and on Linux the AppImage or the .deb.
