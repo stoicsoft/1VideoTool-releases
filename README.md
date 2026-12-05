@@ -1,132 +1,131 @@
-# 1VideoTool
+<p align="center">
+  <a href="https://1videotool.com"><img src="images/banner.png" alt="1VideoTool: Take a script to shots to a finished cut." width="100%"></a>
+</p>
 
-**From script to shots to final cut, in folders you own.**
+<h1 align="center">1VideoTool</h1>
 
-1VideoTool is a local-first AI video studio for macOS. Describe a video or paste a
-screenplay, and it breaks the story into scenes and shots. It makes the pictures, voices
-the narration, cuts to the music, masters the sound, and hands you a finished MP4. It
-checks the result before it calls it done.
+<p align="center"><strong>Describe a video, draft it free, and render a finished MP4 on your own machine.</strong></p>
 
-- **Your coding agent directs it.** The writing is done by the CLI you already use:
-  Claude Code, Codex, Gemini CLI, Cursor Agent, OpenCode, Qwen, Grok, Devin or Aider. You
-  approve the script and the final cut, or let the run go straight through.
-- **Your keys, your bill.** Stills and motion from Gemini (Nano Banana, Veo), Runway and
-  fal go through API keys you paste. Every paid call shows its estimate before it runs.
-  The app sells no compute and adds no markup.
-- **Local where it can be.** Motion-graphics templates, the 2D Ink engine, Blender 3D,
-  narration, the mix and the master all run on your Mac.
-- **Files, not an account.** A production is a folder of readable JSON, media and a
-  ledger. Every take is kept. Nothing needs a login, and API keys live in the macOS
-  Keychain.
+<p align="center">
+  <a href="https://github.com/stoicsoft/1VideoTool-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stoicsoft/1VideoTool-releases?label=latest&color=8A5A2B"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-8A5A2B">
+</p>
 
-## Downloads
+<p align="center">
+  <a href="https://github.com/stoicsoft/1VideoTool-releases/releases/latest"><strong>Download</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://1videotool.com">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://1videotool.com/changelog">Changelog</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/stoicsoft/1VideoTool-releases/issues">Report an issue</a>
+</p>
 
-Get the newest installer from
-[**Releases**](https://github.com/stoicsoft/1VideoTool-releases/releases/latest).
+---
 
-| Your Mac | File |
-|---|---|
-| Apple Silicon (M1 and later) | `1VideoTool_<version>_aarch64.dmg` |
-| Intel | `1VideoTool_<version>_x64.dmg` |
+1VideoTool is a local video studio for macOS, Windows and Linux. Describe a video in a sentence, or paste a
+script, and it writes, designs, voices, scores, masters and checks a finished MP4 on your computer. It is
+for people who need a real video without a long editing session, and for developers who want their coding
+agent to make one. The director is the coding CLI you already use, and every production is a folder of
+files you own.
 
-Open the `.dmg` and drag **1VideoTool** into **Applications**. Requires **macOS 13 Ventura
-or later**. Windows and Linux builds are not available yet.
+- **Your coding agent is the director.** The CLI you already use writes the script and designs every scene, or any MCP client can ask for a video from chat.
+- **Draft free, render locally.** A preview draft costs nothing, and voice, scenes, sound and mastering run on your machine. Cloud providers are optional, on your own keys.
+- **A folder you own, no account.** A production is versioned JSON, media and ledgers on your disk. There is nothing to sign up for.
 
-## Before your first video
+## Download
 
-| You need | Why | How |
+<!-- release:download -->
+**Latest: [v0.21.0](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.21.0)**, released December 5, 2026.
+
+| Platform | Download | Size |
 |---|---|---|
-| **FFmpeg** | Every render, mix, master and export | `brew install ffmpeg` ([Homebrew](https://brew.sh)). The title bar says **No FFmpeg** until it is found. |
-| A coding CLI *(for director runs)* | Writes the script, the shots and the titles | Any one of those listed above, installed and signed in. The app finds it on its own. |
-| Provider keys *(optional)* | AI stills and motion | Settings → Providers. Gemini, Runway, fal. Skip them and everything local still works. |
-| Blender *(optional)* | The 3D route | Settings → Local tools installs a pinned, checksum-verified build, or points to yours. |
-| Local voice *(optional)* | Narration | Settings → Local tools downloads it once. After that it works offline. The macOS voice is the fallback. |
+| macOS, Apple silicon | [`1VideoTool_0.21.0_aarch64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_aarch64.dmg) | 106 MB |
+| macOS, Intel | [`1VideoTool_0.21.0_x64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_x64.dmg) | 112 MB |
+| Windows installer | [`1VideoTool_0.21.0_x64-setup.exe`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_x64-setup.exe) | 83 MB |
+| Linux, AppImage | [`1VideoTool_0.21.0_amd64.AppImage`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_amd64.AppImage) | 252 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1VideoTool_0.21.0_amd64.deb`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_amd64.deb) | 116 MB |
+<!-- /release:download -->
 
-Not sure where to start? Open the bundled **Harbor Light** sample. It's a finished
-12-shot production that exports a storyboard, captions and an edit list with no keys at
-all.
+- **macOS:** open the DMG and drag 1VideoTool into Applications. The app is signed with an Apple Developer ID and notarized, so it opens without a Gatekeeper warning. Pick `aarch64` for an M1 or later chip and `x64` for an Intel Mac.
+- **Windows:** run the installer. It installs for the current user, with no admin rights needed. The installer is not signed with an Authenticode certificate yet, so SmartScreen warns on first run: choose **More info**, then **Run anyway**.
+- **Linux:** both builds are for 64-bit Intel and AMD PCs. On Ubuntu and Debian, install the .deb with `sudo apt install ./1VideoTool_*_amd64.deb`. The AppImage runs on Ubuntu 22.04 or a distribution as new: make it executable with `chmod +x`, then run it.
+- The `.app.tar.gz` files are what the in-app updater downloads. Use the DMG to install by hand.
 
-## What you can make
+Older versions are on the [Releases](https://github.com/stoicsoft/1VideoTool-releases/releases) page.
 
-**Director runs: brief to finished video.** Pick a format, describe the video, choose how
-hands-on to be. Formats set the beats, the length, the aspect ratio and the checks:
+<!-- release:notes -->
+## What's new in 0.21.0
 
-| Format | Format | Format |
-|---|---|---|
-| Product demo | Explainer | Social ad |
-| Brand film | Trailer | Music video (cut to your track) |
-| Training | Documentary | From your script |
+- **Background updates.** A new version downloads while you work and installs when you quit. **Restart to update** installs it at once, and the app now checks every 6 hours while it runs.
+- **Clone a finished video into variants.** Change the hook line, a host's voice or picture, the product image, the language or the aspect ratio. Each variant is its own production, only what changed is made again, and a batch holds up to 100.
+- **Remake a video you like, as your own.** Add a local video as a **Reference**. 1VideoTool studies it on your computer into an editable shot sheet, then the director rebuilds every shot with your brand, words and cast. **A/B** plays the reference next to your remake.
+- **Captions that know who's talking, and edits pinned to words.** Imported conversations find who speaks when, on your computer, and captions take each speaker's colour and name. The Editor's new **Words** view pins titles, sounds and trims to words in the narration.
+- **Export a scene on its own, and 8-bit pixel explainers.** Save any page scene as a transparent WebM, a ProRes 4444 MOV, an MP4 or an offline web page. Ask for an 8-bit explainer and you get pixel art, pixel-font labels and a chiptune bed.
+- **More agents, one MCP name.** Mistral Vibe and DeepSeek Harness can direct productions. AI agents now reach the app as `stoicsoft_1videotool`, and existing entries move on their own. Also fixed: a render that could hang with FFmpeg 9.1, and a timeout that could close other programs on Linux.
 
-Each run writes, checks and repairs its own script. It voices the lines, renders, and
-masters the loudness to a streaming target (−16 LUFS). Before the final gate it checks the
-master: length against the brief, aspect ratio, loudness and peak, unintended black
-frames, and motion in the opening frames.
+[Full release notes](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.21.0)
+<!-- /release:notes -->
 
-**Three ways to make pictures:**
+## Features
 
-- **Motion graphics.** Kinetic type, charts, countdowns, timelines, product spotlights,
-  before/after, collage and more. Rendered frame by frame on your Mac, with bundled fonts
-  and assets.
-- **Ink.** A 2D illustration and animation engine: rigs, springs, walk cycles, cel,
-  watercolour and cutout styles, print filters, and an anime character pack with posable
-  characters and spring-physics hair.
-- **3D with Blender.** Your agent writes each shot as a scene. The app compiles it for
-  Blender, renders it with Eevee or Cycles, and lip-syncs characters to the dialogue.
+### Make a video
 
-Add cloud stills and motion on top with your own keys, and keep every take side by side.
+- **Prompt, draft, render.** Describe the video and Auto picks the kind, the frame and the length. **Preview first** drafts it with text cards and a scratch voice at no render cost, and **Render full video** shows the time, the scenes and the cost before anything spends.
+- **Ten kinds of video.** Product demo, explainer, tutorial, social clip, story, blank, from a script (Fountain screenplays), trailer, brand film and music video. Each sets the length, the frame, the beats, the music bed and the loudness.
+- **Directed by your coding CLI.** Claude Code, Codex, Cursor Agent, OpenCode, Kimi Code, Antigravity, Hermes Agent, Mistral Vibe or DeepSeek Harness writes the script and designs every scene. No CLI? An Ollama Cloud or OpenCode Go key lets the app run the director itself.
+- **Scenes designed for each film.** Every 2D scene is laid out as its own page, with its own layout, type, colours and motion, and rendered in a hidden Chrome or Edge with the network cut off. Trailers, brand films and music videos can go to Blender for 3D shots (slower, in beta).
+- **The Editor.** Every production opens on a timeline with Shots, Text, Voice, Music and SFX tracks. Edit by hand or ask the agent in words, and the cut saves itself.
+- **Variants and remakes.** Turn one finished video into a batch of variants, or rebuild a reference video shot by shot with your own material.
 
-**Let your agent drive it.** Connect Claude Code, Codex, Cursor or any MCP client in
-**Settings → MCP access**. It can start a video from a brief, follow the director run,
-approve or send back each step, and collect the finished files while you watch in the app.
-Each connection has its own token, permissions and expiry, and you can revoke it any time.
+### Sound and voice
 
-**Deliver.** A final MP4, a storyboard PDF, captions (SRT), an FCP7 XML edit list for
-your editor, and a manifest that records the provider, prompt and file hash of every
-asset.
+- **Local voices.** Narration from Piper, the voice built into macOS or Windows, or your own voices from 1AudioTool (needs 1AudioTool Pro). ElevenLabs is optional. The director picks a voice from what your computer has and never picks a paid one on its own.
+- **Sound placed from the scene.** Effects and ambience come from what happens on screen, drawn from 84 procedural recipes and 30 palettes. The mix is mastered to -14 LUFS for social and product videos or -16 LUFS for long-form, with a -1.0 dBTP ceiling.
 
-## Free and Pro
+### Your own footage
 
-The free tier never expires and has no trial clock.
+- **Video Editor.** Import recordings and cut them with a pacing profile: short vertical, conversational, essay or story. Speaker detection colours and names captions per person, and nothing about voices or faces leaves your computer.
 
-| | Free | Pro |
-|---|---|---|
-| Finished-video exports | 25 | Unlimited |
-| Director runs | 10 | Unlimited |
-| Output | Up to 1080p, 30 fps, 3 minutes | Up to 4K, 60 fps, 10 minutes |
-| End card | "Made with 1VideoTool", 2 s, can be switched off | None |
-| Drafts, previews, takes, storyboards, captions, FCP7 XML | Unlimited | Unlimited |
+### Agents, checks and delivery
 
-The free tier never watermarks your footage. You paid your provider for those shots.
-
-**Pro is one payment, not a subscription:** $29 for one Mac, $59 for three, $89 for five.
-It includes 12 months of updates, and the version you have keeps working forever after
-that. Buy and activate from **Settings → License & updates**.
+- **An MCP server for your agent.** Connect Claude Code, Codex, Cursor, Gemini CLI, OpenCode, VS Code, Claude Desktop or any MCP client in **Settings → MCP access**. Each connection has its own preset, scope, expiry and token, which you can revoke at any time. Runs over MCP stop at the script, the animatic and the final cut until you approve.
+- **Checked before it is done.** The master is checked for aspect ratio, loudness and peak, and unintended black frames. Text that runs off the frame or is too small to read on a phone sends a scene back to the director.
+- **Normal files out.** A final MP4, an animatic, a storyboard PDF, SRT captions, an FCP7 XML edit list and a manifest that records where every asset came from.
+- **Private by default.** Productions stay on your disk. Provider keys live in the macOS Keychain, the Windows Credential Manager or the Linux keyring, and never reach the director CLI.
+- **Part of the StoicSoft suite.** 1VideoTool can make a 1MarketingTool campaign's episodes (Beta) and connects to 1AudioTool in one click.
 
 ## Updates
 
-The app checks this repository for new versions and installs them from **Settings →
-License & updates**. Every update is signed, and the app refuses one that isn't. Only published
-releases are served; drafts are not.
+1VideoTool updates itself. It reads `latest.json` from the latest published release and verifies each update's `.sig` signature before installing; an update whose signature doesn't match is refused. On macOS the update is the `.app.tar.gz` for your chip, on Windows the setup `.exe`, and on Linux the AppImage or the .deb.
 
-## Privacy
+Since 0.21.0, a new version downloads in the background and installs when you quit. Turn this off with **Download updates automatically** in **Settings → License → Updates**. Only a version your license covers downloads by itself. The Windows app, the AppImage and a Mac copy in a folder you can write to, such as Applications, update on their own. The .deb and a Mac copy run from the disk image wait for your click.
 
-- Productions, media and logs stay on your disk.
-- API keys stay in the macOS Keychain. They never go into a production folder, a
-  manifest or an agent prompt.
-- Anonymous usage counts are off until you say yes, and can be turned off in
-  **Settings → General → Privacy**. They never include your scripts, prompts, footage, file names or
-  keys.
+Only published releases are served; drafts are not.
 
-## Troubleshooting
+## System requirements
 
-- **"1VideoTool can't be opened" / "unidentified developer".** Right-click the app →
-  **Open** → **Open** once. Later signed releases won't ask.
-- **No FFmpeg** in the title bar. Run `brew install ffmpeg`, then restart the app.
-- **The agent isn't listed.** Check that the CLI runs in Terminal and is signed in, then
-  press **Rescan Blender & CLIs** in Settings → Local tools.
+- **macOS** 13 Ventura or later, on Apple silicon or Intel.
+- **Windows** 10 or later, 64-bit.
+- **Linux**, 64-bit Intel or AMD, Ubuntu 22.04 or a distribution as new.
+- **FFmpeg**, which the app can install for you into its own folder, or point it at your own.
+- **Google Chrome or Microsoft Edge** to render scenes (Chromium also works on Linux). Windows ships with Edge.
+- **A director:** a coding CLI you are signed into, or an Ollama Cloud or OpenCode Go key.
+- Optional: Blender for 3D shots (the app installs a managed Blender 4.5.3), 1AudioTool Pro for your own voices, and Runway, fal.ai, OpenRouter or ElevenLabs keys.
 
-## Issues
+## Pricing
 
-This repository holds the release files; the source lives elsewhere. File bugs and
-requests in [Issues](https://github.com/stoicsoft/1VideoTool-releases/issues). Include
-your macOS version, your Mac's chip, and the app version from Settings.
+The free tier never expires and has no trial clock: 25 finished-video exports and 10 director runs, with output up to 1080p, 30 fps and 3 minutes. Delivered cuts get a two-second "Made with 1VideoTool" end card, on by default, which you can turn off. Your footage is never watermarked. Drafts, previews, takes, storyboards, captions, FCP7 XML and the manifest are never counted.
+
+**Pro is one payment, not a subscription:** $29 for one device, $59 for three, $89 for five, on Mac, Windows or Linux. It removes the budgets, raises output to 4K, 60 fps and 10 minutes, and drops the end card. It includes 12 months of updates, and the build keeps working after that. Paste the key into **Settings → License**. StoicSoft bundle keys work too.
+
+See [1videotool.com/pricing](https://1videotool.com/pricing) for bundles and the full comparison.
+
+## Support
+
+- **Bugs and requests:** [GitHub Issues](https://github.com/stoicsoft/1VideoTool-releases/issues)
+- **Feedback:** [feedback.stoicsoft.com](https://feedback.stoicsoft.com)
+
+---
+
+<p align="center">Made by <a href="https://stoicsoft.com">StoicSoft</a> · This repository hosts installers and the update feed; the source code lives elsewhere.</p>
