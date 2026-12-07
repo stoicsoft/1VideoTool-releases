@@ -36,15 +36,15 @@ files you own.
 ## Download
 
 <!-- release:download -->
-**Latest: [v0.21.0](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.21.0)**, released December 5, 2026.
+**Latest: [v0.22.0](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.22.0)**, released December 7, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1VideoTool_0.21.0_aarch64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_aarch64.dmg) | 106 MB |
-| macOS, Intel | [`1VideoTool_0.21.0_x64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_x64.dmg) | 112 MB |
-| Windows installer | [`1VideoTool_0.21.0_x64-setup.exe`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_x64-setup.exe) | 83 MB |
-| Linux, AppImage | [`1VideoTool_0.21.0_amd64.AppImage`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_amd64.AppImage) | 252 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1VideoTool_0.21.0_amd64.deb`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.21.0/1VideoTool_0.21.0_amd64.deb) | 116 MB |
+| macOS, Apple silicon | [`1VideoTool_0.22.0_aarch64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.22.0/1VideoTool_0.22.0_aarch64.dmg) | 106 MB |
+| macOS, Intel | [`1VideoTool_0.22.0_x64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.22.0/1VideoTool_0.22.0_x64.dmg) | 112 MB |
+| Windows installer | [`1VideoTool_0.22.0_x64-setup.exe`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.22.0/1VideoTool_0.22.0_x64-setup.exe) | 83 MB |
+| Linux, AppImage | [`1VideoTool_0.22.0_amd64.AppImage`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.22.0/1VideoTool_0.22.0_amd64.AppImage) | 252 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1VideoTool_0.22.0_amd64.deb`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.22.0/1VideoTool_0.22.0_amd64.deb) | 116 MB |
 <!-- /release:download -->
 
 - **macOS:** open the DMG and drag 1VideoTool into Applications. The app is signed with an Apple Developer ID and notarized, so it opens without a Gatekeeper warning. Pick `aarch64` for an M1 or later chip and `x64` for an Intel Mac.
@@ -55,16 +55,12 @@ files you own.
 Older versions are on the [Releases](https://github.com/stoicsoft/1VideoTool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 0.21.0
+## What's new in 0.22.0
 
-- **Background updates.** A new version downloads while you work and installs when you quit. **Restart to update** installs it at once, and the app now checks every 6 hours while it runs.
-- **Clone a finished video into variants.** Change the hook line, a host's voice or picture, the product image, the language or the aspect ratio. Each variant is its own production, only what changed is made again, and a batch holds up to 100.
-- **Remake a video you like, as your own.** Add a local video as a **Reference**. 1VideoTool studies it on your computer into an editable shot sheet, then the director rebuilds every shot with your brand, words and cast. **A/B** plays the reference next to your remake.
-- **Captions that know who's talking, and edits pinned to words.** Imported conversations find who speaks when, on your computer, and captions take each speaker's colour and name. The Editor's new **Words** view pins titles, sounds and trims to words in the narration.
-- **Export a scene on its own, and 8-bit pixel explainers.** Save any page scene as a transparent WebM, a ProRes 4444 MOV, an MP4 or an offline web page. Ask for an 8-bit explainer and you get pixel art, pixel-font labels and a chiptune bed.
-- **More agents, one MCP name.** Mistral Vibe and DeepSeek Harness can direct productions. AI agents now reach the app as `stoicsoft_1videotool`, and existing entries move on their own. Also fixed: a render that could hang with FFmpeg 9.1, and a timeout that could close other programs on Linux.
+- **Oh My Pi directs productions.** When Oh My Pi (`omp`) is installed, Settings → Coding agent shows it Ready, and it can direct a production and render it like the other coding…
+- **Windows and Linux show Ctrl+Enter as the send shortcut.** The Home brief, the Playground and the 3D composer showed ⌘↵ on every system.
 
-[Full release notes](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.21.0)
+[Full release notes](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.22.0)
 <!-- /release:notes -->
 
 ## Features
