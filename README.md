@@ -36,15 +36,15 @@ files you own.
 ## Download
 
 <!-- release:download -->
-**Latest: [v0.23.0](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.23.0)**, released December 7, 2026.
+**Latest: [v0.23.1](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.23.1)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1VideoTool_0.23.0_aarch64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.0/1VideoTool_0.23.0_aarch64.dmg) | 107 MB |
-| macOS, Intel | [`1VideoTool_0.23.0_x64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.0/1VideoTool_0.23.0_x64.dmg) | 113 MB |
-| Windows installer | [`1VideoTool_0.23.0_x64-setup.exe`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.0/1VideoTool_0.23.0_x64-setup.exe) | 83 MB |
-| Linux, AppImage | [`1VideoTool_0.23.0_amd64.AppImage`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.0/1VideoTool_0.23.0_amd64.AppImage) | 252 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1VideoTool_0.23.0_amd64.deb`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.0/1VideoTool_0.23.0_amd64.deb) | 116 MB |
+| macOS, Apple silicon | [`1VideoTool_0.23.1_aarch64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.1/1VideoTool_0.23.1_aarch64.dmg) | 107 MB |
+| macOS, Intel | [`1VideoTool_0.23.1_x64.dmg`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.1/1VideoTool_0.23.1_x64.dmg) | 113 MB |
+| Windows installer | [`1VideoTool_0.23.1_x64-setup.exe`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.1/1VideoTool_0.23.1_x64-setup.exe) | 83 MB |
+| Linux, AppImage | [`1VideoTool_0.23.1_amd64.AppImage`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.1/1VideoTool_0.23.1_amd64.AppImage) | 253 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1VideoTool_0.23.1_amd64.deb`](https://github.com/stoicsoft/1VideoTool-releases/releases/download/v0.23.1/1VideoTool_0.23.1_amd64.deb) | 116 MB |
 <!-- /release:download -->
 
 - **macOS:** open the DMG and drag 1VideoTool into Applications. The app is signed with an Apple Developer ID and notarized, so it opens without a Gatekeeper warning. Pick `aarch64` for an M1 or later chip and `x64` for an Intel Mac.
@@ -55,12 +55,13 @@ files you own.
 Older versions are on the [Releases](https://github.com/stoicsoft/1VideoTool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 0.23.0
+## What's new in 0.23.1
 
-- **Use your own compatible endpoint for video, stills, voice, music and sound effects.** Settings → Advanced generation has a new Custom providers card.
-- **The Editor's draft preview plays the voice cleanly.** The voice could play as short, muffled fragments that each started with a click.
+- **OpenCode 2 works as a coding agent.** With OpenCode 2 installed, every OpenCode turn stopped at the start, because 1VideoTool passed it options that only OpenCode 1 understands.
+- **Oh My Pi falls back when a model is rate-limited.** On macOS and Linux, Oh My Pi turns left out your retry settings, including the fallback models in `retry.fallbackChains` of your Oh My Pi `config.yml`.
+- **A rate-limited Oh My Pi turn says why it failed.** When Oh My Pi's last request still fails, the error names the model, the sign-in it used, the status the provider answered and, for a rate limit…
 
-[Full release notes](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.23.0)
+[Full release notes](https://github.com/stoicsoft/1VideoTool-releases/releases/tag/v0.23.1)
 <!-- /release:notes -->
 
 ## Features
